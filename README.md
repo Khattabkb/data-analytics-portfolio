@@ -1,3 +1,5 @@
+![Data Analytics Portfolio](portfolio-thumbnail.png)
+
 # Khattab Salim — Data Analytics Portfolio
 
 Three end-to-end analytics projects demonstrating SQL, Python, and BI/visualization
