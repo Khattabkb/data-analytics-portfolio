@@ -2,6 +2,8 @@
 
 # Khattab Salim — Data Analytics Portfolio
 
+Data/Business Analyst | Power BI, SQL, Python, Advanced Excel | Dubai, UAE — linkedin.com/in/khattab-salim-analyst
+
 Three end-to-end analytics projects demonstrating SQL, Python, and BI/visualization
 skills across operations, retail, and customer-retention use cases.
 
