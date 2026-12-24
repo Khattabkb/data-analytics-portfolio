@@ -15,12 +15,15 @@ skills across operations, retail, and customer-retention use cases.
 
 ## Repository structure
 ```
-portfolio/
-├── data/      # datasets (CSV)
-├── code/      # Python analysis scripts
-├── sql/       # SQL query sets
-├── charts/    # generated visualizations
-└── README.md
+data-analytics-portfolio/
+├── README.md
+├── portfolio-thumbnail.png
+└── Khattab-portfolio/
+    ├── README.md
+    ├── data/      # datasets (CSV)
+    ├── code/      # Python analysis scripts
+    ├── sql/       # SQL query sets
+    └── charts/    # generated visualizations
 ```
 
 ## Project summaries

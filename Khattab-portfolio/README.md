@@ -1,5 +1,7 @@
 # Khattab Salim — Data Analytics Portfolio
 
+Data/Business Analyst | Power BI, SQL, Python, Advanced Excel | Dubai, UAE — linkedin.com/in/khattab-salim-analyst
+
 Three end-to-end analytics projects demonstrating SQL, Python, and BI/visualization
 skills across operations, retail, and customer-retention use cases.
 
@@ -11,26 +13,23 @@ skills across operations, retail, and customer-retention use cases.
 
 ## Repository structure
 ```
-portfolio/
+Khattab-portfolio/
+├── README.md
 ├── data/      # datasets (CSV)
 ├── code/      # Python analysis scripts
 ├── sql/       # SQL query sets
-├── charts/    # generated visualizations
-└── README.md
+└── charts/    # generated visualizations
 ```
 
 ## Project summaries
 
 ### 1. Call Center Performance & CSAT Analysis
 Analyzed 4,000 support tickets to explain what drives customer satisfaction.
-**Key finding:** CSAT drops sharply once handle time exceeds channel norms, and a
-9-point FCR gap between teams explained most of the CSAT variance — pointing to
-coaching, not staffing, as the highest-ROI fix.
+**Key finding:** Team B scores 92.6% CSAT vs Team A's 80.1% — a 12.5-point gap — yet first-contact resolution is identical (79.6% for both) and handle time is the same (8.9 min). FCR helps overall (87.7% CSAT when resolved first time vs 83.1% when not), but it does not explain the team gap; the driver is likely case/channel mix or agent experience, which are not in this dataset.
 
 ### 2. Retail Sales & Profitability Analysis
 Analyzed ~10.6M AED of sales across regions, segments, and categories using SQL and Python.
-**Key finding:** Technology orders turn unprofitable above a ~20% discount, while
-Office Supplies stay healthy — a case for category-specific discount caps.
+**Key finding:** Technology break-even sits between 20% and 30% discount: at 20% it still earns about +AED 120/order (4% margin), while at 30% it loses about AED 61/order (−2%). A 20% discount already leaves almost no buffer, so Technology deals above roughly 20% should need extra approval.
 
 ### 3. Customer Churn Analysis & Prediction
 Built a logistic-regression model (ROC-AUC 0.82) to identify at-risk customers.
